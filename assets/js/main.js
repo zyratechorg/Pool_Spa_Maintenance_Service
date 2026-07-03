@@ -197,7 +197,7 @@ function initBeforeAfterSlider() {
   const slider = document.querySelector('.ba-slider');
   if (!slider) return;
   
-  const afterImage = slider.querySelector('.ba-after');
+  const beforeImage = slider.querySelector('.ba-before');
   const handle = slider.querySelector('.ba-slider-handle');
   const button = slider.querySelector('.ba-slider-button');
   
@@ -216,7 +216,7 @@ function initBeforeAfterSlider() {
     const isRtl = document.documentElement.getAttribute('dir') === 'rtl';
     const displayPercentage = isRtl ? (100 - percentage) : percentage;
     
-    afterImage.style.width = `${displayPercentage}%`;
+    beforeImage.style.width = `${displayPercentage}%`;
     handle.style.left = `${percentage}%`;
     button.style.left = `${percentage}%`;
   };

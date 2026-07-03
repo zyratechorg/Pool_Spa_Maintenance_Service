@@ -1527,12 +1527,12 @@ footer p {
 }
 
 .ba-before {
-  z-index: 1;
+  z-index: 2;
+  width: 50%;
 }
 
 .ba-after {
-  z-index: 2;
-  width: 50%;
+  z-index: 1;
 }
 
 .ba-slider-handle {
@@ -2263,6 +2263,25 @@ footer p {
   box-shadow: var(--shadow-md);
 }
 
+/* RTL Journey Timeline Overrides */
+[dir="rtl"] .journey-timeline::before {
+  left: auto;
+  right: 108px;
+}
+
+[dir="rtl"] .journey-item::after {
+  left: auto;
+  right: 103px;
+}
+
+[dir="rtl"] .journey-year {
+  text-align: left;
+}
+
+[dir="rtl"] .journey-item .glass-panel:hover {
+  transform: translateX(-10px);
+}
+
 /* Mobile responsive timeline styles */
 @media (max-width: 576px) {
   .journey-timeline::before {
@@ -2438,7 +2457,8 @@ footer p {
 }
 
 .comparison-table th {
-  background: var(--bg-secondary);
+  background: var(--primary-color);
+  color: #ffffff;
   font-family: var(--font-heading);
   font-weight: 600;
   font-size: 1.05rem;
@@ -2683,6 +2703,10 @@ footer p {
 textarea.form-control {
   height: 150px;
   resize: vertical;
+}
+
+[data-theme="dark"] input[type="date"]::-webkit-calendar-picker-indicator {
+  filter: invert(1);
 }
 
 /* Error message styling */
@@ -3782,4 +3806,34 @@ textarea.form-control {
 .tl-bento-card {
   min-height: auto;
 }
+}
+
+.chemistry-content-box {
+  padding: 4rem;
+  text-align: center;
+  margin: 0 auto;
+}
+
+.chemistry-content-box ul {
+  justify-content: center;
+}
+
+@media (max-width: 768px) {
+  .chemistry-content-box {
+    padding: 2.5rem 1.5rem;
+  }
+}
+
+@media (min-width: 576px) and (max-width: 1024px) {
+  .issues-grid {
+    grid-template-columns: repeat(2, 1fr) !important;
+  }
+  .pricing-grid-4 > .package-card {
+    flex: 0 0 calc(50% - 1rem) !important;
+    max-width: calc(50% - 1rem) !important;
+  }
+  .team-grid-4 > div {
+    flex: 0 0 calc(50% - 1.5rem) !important;
+    max-width: calc(50% - 1.5rem) !important;
+  }
 }

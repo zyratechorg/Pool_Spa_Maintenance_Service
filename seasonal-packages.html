@@ -77,46 +77,64 @@
         <p>Choose a dedicated single-service prep package or subscribe to our year-round seasonal care sequence.</p>
       </div>
 
-      <div class="grid-4">
+      <div style="display: flex; flex-direction: column; gap: 4rem;">
+        
         <!-- Spring Startup -->
-        <div class="premium-card">
-          <img src="assets/images/Spring Re-Opening.png" alt="Spring Pool Re-Opening">
-          <span class="badge-season spring">Spring Startup</span>
-          <h3>Spring Re-Opening</h3>
-          <div class="package-price">$250 <span class="price-unit">/one-time</span></div>
-          <p>Get your pool ready for swim season. We remove and clean covers, clear winter sludge, verify pump operation, and shock chemical levels.</p>
-          <button onclick="selectPackage('spring')" class="btn btn-primary card-action-btn" style="width: 100%;">Book Spring Startup <i class="fas fa-calendar-plus"></i></button>
+        <div style="display: flex; flex-wrap: wrap; gap: 0; align-items: stretch; background: var(--bg-secondary); border-radius: 12px; overflow: hidden; box-shadow: 0 10px 30px rgba(0,0,0,0.05);">
+          <div style="flex: 1; min-width: 300px; display: flex;">
+            <img src="assets/images/Spring Re-Opening.png" alt="Spring Pool Re-Opening" style="width: 100%; height: 100%; object-fit: cover; min-height: 350px;">
+          </div>
+          <div style="flex: 1; min-width: 300px; padding: 3rem 4rem; display: flex; flex-direction: column; justify-content: center;">
+            <span class="badge-season spring" style="display: inline-block; margin-bottom: 1rem; align-self: flex-start;">Spring Startup</span>
+            <h3 style="font-size: 2rem; margin-bottom: 1rem;">Spring Re-Opening</h3>
+            <div class="package-price" style="margin-bottom: 1.5rem;">$250 <span class="price-unit">/one-time</span></div>
+            <p style="margin-bottom: 2rem; line-height: 1.7; color: var(--text-muted);">Get your pool ready for swim season. We remove and clean covers, clear winter sludge, verify pump operation, and shock chemical levels.</p>
+            <button onclick="selectPackage('spring')" class="btn btn-primary card-action-btn" style="align-self: flex-start;">Book Spring Startup <i class="fas fa-calendar-plus"></i></button>
+          </div>
         </div>
 
         <!-- Summer Peak Care -->
-        <div class="premium-card">
-          <img src="assets/images/Peak Summer Valet.png" alt="Peak Summer Valet Care">
-          <span class="badge-season summer">Summer Peak</span>
-          <h3>Peak Summer Valet</h3>
-          <div class="package-price">$190 <span class="price-unit">/month</span></div>
-          <p>High-frequency maintenance when bather loads peak. We manage sanitizer evaporation, control algae blooms, and clean filters.</p>
-          <button onclick="selectPackage('summer')" class="btn btn-primary card-action-btn" style="width: 100%;">Book Summer Care <i class="fas fa-calendar-plus"></i></button>
+        <div style="display: flex; flex-wrap: wrap; gap: 0; align-items: stretch; flex-direction: row-reverse; background: var(--bg-color); border-radius: 12px; overflow: hidden; box-shadow: 0 10px 30px rgba(0,0,0,0.05); border: 1px solid var(--border-color);">
+          <div style="flex: 1; min-width: 300px; display: flex;">
+            <img src="assets/images/Peak Summer Valet.png" alt="Peak Summer Valet Care" style="width: 100%; height: 100%; object-fit: cover; min-height: 350px;">
+          </div>
+          <div style="flex: 1; min-width: 300px; padding: 3rem 4rem; display: flex; flex-direction: column; justify-content: center;">
+            <span class="badge-season summer" style="display: inline-block; margin-bottom: 1rem; align-self: flex-start;">Summer Peak</span>
+            <h3 style="font-size: 2rem; margin-bottom: 1rem;">Peak Summer Valet</h3>
+            <div class="package-price" style="margin-bottom: 1.5rem;">$190 <span class="price-unit">/month</span></div>
+            <p style="margin-bottom: 2rem; line-height: 1.7; color: var(--text-muted);">High-frequency maintenance when bather loads peak. We manage sanitizer evaporation, control algae blooms, and clean filters.</p>
+            <button onclick="selectPackage('summer')" class="btn btn-primary card-action-btn" style="align-self: flex-start;">Book Summer Care <i class="fas fa-calendar-plus"></i></button>
+          </div>
         </div>
 
         <!-- Autumn Preservation -->
-        <div class="premium-card">
-          <img src="assets/images/Autumn.png" alt="Autumn Pool Preservation">
-          <span class="badge-season autumn">Autumn Prep</span>
-          <h3>Autumn Preservation</h3>
-          <div class="package-price">$220 <span class="price-unit">/one-time</span></div>
-          <p>Protect your pool layout from heavy fall leaf debris and organic stains. We install leaf traps, balance pH, and inspect heater mechanics.</p>
-          <button onclick="selectPackage('autumn')" class="btn btn-primary card-action-btn" style="width: 100%;">Book Autumn Prep <i class="fas fa-calendar-plus"></i></button>
+        <div style="display: flex; flex-wrap: wrap; gap: 0; align-items: stretch; background: var(--bg-secondary); border-radius: 12px; overflow: hidden; box-shadow: 0 10px 30px rgba(0,0,0,0.05);">
+          <div style="flex: 1; min-width: 300px; display: flex;">
+            <img src="assets/images/Autumn.png" alt="Autumn Pool Preservation" style="width: 100%; height: 100%; object-fit: cover; min-height: 350px;">
+          </div>
+          <div style="flex: 1; min-width: 300px; padding: 3rem 4rem; display: flex; flex-direction: column; justify-content: center;">
+            <span class="badge-season autumn" style="display: inline-block; margin-bottom: 1rem; align-self: flex-start;">Autumn Prep</span>
+            <h3 style="font-size: 2rem; margin-bottom: 1rem;">Autumn Preservation</h3>
+            <div class="package-price" style="margin-bottom: 1.5rem;">$220 <span class="price-unit">/one-time</span></div>
+            <p style="margin-bottom: 2rem; line-height: 1.7; color: var(--text-muted);">Protect your pool layout from heavy fall leaf debris and organic stains. We install leaf traps, balance pH, and inspect heater mechanics.</p>
+            <button onclick="selectPackage('autumn')" class="btn btn-primary card-action-btn" style="align-self: flex-start;">Book Autumn Prep <i class="fas fa-calendar-plus"></i></button>
+          </div>
         </div>
 
         <!-- Winterizing Close-Down -->
-        <div class="premium-card">
-          <img src="assets/images/Winter Close-Down.png" alt="Winter Pool Close-Down">
-          <span class="badge-season winter">Winter Blowout</span>
-          <h3>Winter Close-Down</h3>
-          <div class="package-price">$290 <span class="price-unit">/one-time</span></div>
-          <p>Prevent frost pipe damage. We blow out all water lines, install expansion plugs, load heavy winter algaecide, and fit custom winter safety covers.</p>
-          <button onclick="selectPackage('winter')" class="btn btn-primary card-action-btn" style="width: 100%;">Book Winterizing <i class="fas fa-calendar-plus"></i></button>
+        <div style="display: flex; flex-wrap: wrap; gap: 0; align-items: stretch; flex-direction: row-reverse; background: var(--bg-color); border-radius: 12px; overflow: hidden; box-shadow: 0 10px 30px rgba(0,0,0,0.05); border: 1px solid var(--border-color);">
+          <div style="flex: 1; min-width: 300px; display: flex;">
+            <img src="assets/images/Winter Close-Down.png" alt="Winter Pool Close-Down" style="width: 100%; height: 100%; object-fit: cover; min-height: 350px;">
+          </div>
+          <div style="flex: 1; min-width: 300px; padding: 3rem 4rem; display: flex; flex-direction: column; justify-content: center;">
+            <span class="badge-season winter" style="display: inline-block; margin-bottom: 1rem; align-self: flex-start;">Winter Blowout</span>
+            <h3 style="font-size: 2rem; margin-bottom: 1rem;">Winter Close-Down</h3>
+            <div class="package-price" style="margin-bottom: 1.5rem;">$290 <span class="price-unit">/one-time</span></div>
+            <p style="margin-bottom: 2rem; line-height: 1.7; color: var(--text-muted);">Prevent frost pipe damage. We blow out all water lines, install expansion plugs, load heavy winter algaecide, and fit custom winter safety covers.</p>
+            <button onclick="selectPackage('winter')" class="btn btn-primary card-action-btn" style="align-self: flex-start;">Book Winterizing <i class="fas fa-calendar-plus"></i></button>
+          </div>
         </div>
+
       </div>
     </div>
   </section>
@@ -213,52 +231,52 @@
           <tbody>
             <tr>
               <td>Safety Cover Handling & Cleaning</td>
-              <td><i class="fas fa-check" style="color: var(--secondary-light);"></i></td>
+              <td><i class="fas fa-check" style="color: var(--primary-color); font-size: 1.25rem; font-weight: bold;"></i></td>
               <td><i class="fas fa-times" style="color: var(--text-muted);"></i></td>
               <td><i class="fas fa-times" style="color: var(--text-muted);"></i></td>
-              <td><i class="fas fa-check" style="color: var(--secondary-light);"></i></td>
+              <td><i class="fas fa-check" style="color: var(--primary-color); font-size: 1.25rem; font-weight: bold;"></i></td>
             </tr>
             <tr>
               <td>Pipe Blowouts & Freeze-plugs</td>
               <td><i class="fas fa-times" style="color: var(--text-muted);"></i></td>
               <td><i class="fas fa-times" style="color: var(--text-muted);"></i></td>
               <td><i class="fas fa-times" style="color: var(--text-muted);"></i></td>
-              <td><i class="fas fa-check" style="color: var(--secondary-light);"></i></td>
+              <td><i class="fas fa-check" style="color: var(--primary-color); font-size: 1.25rem; font-weight: bold;"></i></td>
             </tr>
             <tr>
               <td>Skimming, Brushing & Vacuuming</td>
-              <td><i class="fas fa-check" style="color: var(--secondary-light);"></i></td>
-              <td><i class="fas fa-check" style="color: var(--secondary-light);"></i></td>
-              <td><i class="fas fa-check" style="color: var(--secondary-light);"></i></td>
+              <td><i class="fas fa-check" style="color: var(--primary-color); font-size: 1.25rem; font-weight: bold;"></i></td>
+              <td><i class="fas fa-check" style="color: var(--primary-color); font-size: 1.25rem; font-weight: bold;"></i></td>
+              <td><i class="fas fa-check" style="color: var(--primary-color); font-size: 1.25rem; font-weight: bold;"></i></td>
               <td><i class="fas fa-times" style="color: var(--text-muted);"></i></td>
             </tr>
             <tr>
               <td>Water Level Maintenance</td>
-              <td><i class="fas fa-check" style="color: var(--secondary-light);"></i></td>
-              <td><i class="fas fa-check" style="color: var(--secondary-light);"></i></td>
+              <td><i class="fas fa-check" style="color: var(--primary-color); font-size: 1.25rem; font-weight: bold;"></i></td>
+              <td><i class="fas fa-check" style="color: var(--primary-color); font-size: 1.25rem; font-weight: bold;"></i></td>
               <td><i class="fas fa-times" style="color: var(--text-muted);"></i></td>
-              <td><i class="fas fa-check" style="color: var(--secondary-light);"></i> (Lowering)</td>
+              <td><i class="fas fa-check" style="color: var(--primary-color); font-size: 1.25rem; font-weight: bold;"></i> (Lowering)</td>
             </tr>
             <tr>
               <td>Algae Chemical Protection</td>
-              <td><i class="fas fa-check" style="color: var(--secondary-light);"></i> (Shock)</td>
-              <td><i class="fas fa-check" style="color: var(--secondary-light);"></i> (Stabilizers)</td>
-              <td><i class="fas fa-check" style="color: var(--secondary-light);"></i> (Inhibitors)</td>
-              <td><i class="fas fa-check" style="color: var(--secondary-light);"></i> (Winterizer)</td>
+              <td><i class="fas fa-check" style="color: var(--primary-color); font-size: 1.25rem; font-weight: bold;"></i> (Shock)</td>
+              <td><i class="fas fa-check" style="color: var(--primary-color); font-size: 1.25rem; font-weight: bold;"></i> (Stabilizers)</td>
+              <td><i class="fas fa-check" style="color: var(--primary-color); font-size: 1.25rem; font-weight: bold;"></i> (Inhibitors)</td>
+              <td><i class="fas fa-check" style="color: var(--primary-color); font-size: 1.25rem; font-weight: bold;"></i> (Winterizer)</td>
             </tr>
             <tr>
               <td>Filter Element Deep Clean</td>
-              <td><i class="fas fa-check" style="color: var(--secondary-light);"></i></td>
-              <td><i class="fas fa-check" style="color: var(--secondary-light);"></i> (Weekly flush)</td>
+              <td><i class="fas fa-check" style="color: var(--primary-color); font-size: 1.25rem; font-weight: bold;"></i></td>
+              <td><i class="fas fa-check" style="color: var(--primary-color); font-size: 1.25rem; font-weight: bold;"></i> (Weekly flush)</td>
               <td><i class="fas fa-times" style="color: var(--text-muted);"></i></td>
-              <td><i class="fas fa-check" style="color: var(--secondary-light);"></i></td>
+              <td><i class="fas fa-check" style="color: var(--primary-color); font-size: 1.25rem; font-weight: bold;"></i></td>
             </tr>
             <tr>
               <td>Equipment Room Audit</td>
-              <td><i class="fas fa-check" style="color: var(--secondary-light);"></i></td>
-              <td><i class="fas fa-check" style="color: var(--secondary-light);"></i></td>
-              <td><i class="fas fa-check" style="color: var(--secondary-light);"></i></td>
-              <td><i class="fas fa-check" style="color: var(--secondary-light);"></i></td>
+              <td><i class="fas fa-check" style="color: var(--primary-color); font-size: 1.25rem; font-weight: bold;"></i></td>
+              <td><i class="fas fa-check" style="color: var(--primary-color); font-size: 1.25rem; font-weight: bold;"></i></td>
+              <td><i class="fas fa-check" style="color: var(--primary-color); font-size: 1.25rem; font-weight: bold;"></i></td>
+              <td><i class="fas fa-check" style="color: var(--primary-color); font-size: 1.25rem; font-weight: bold;"></i></td>
             </tr>
           </tbody>
         </table>
@@ -298,7 +316,7 @@
             </div>
             <div class="form-group">
               <label for="selectedPackage">Selected Package</label>
-              <select id="selectedPackage" class="form-control" style="border-radius: 8px; width: 100%; padding: 0.75rem 1rem; border: 1px solid var(--border-color); background: var(--bg-color); color: var(--text-color);">
+              <select id="selectedPackage" class="form-control" style="border-radius: 8px; width: 100%; padding: 0.75rem 1rem; border: 1px solid var(--border-color); background: var(--bg-secondary); color: var(--text-color);">
                 <option value="spring">Spring Startup ($250)</option>
                 <option value="summer">Peak Summer Care ($190/mo)</option>
                 <option value="autumn">Autumn Preservation ($220)</option>
@@ -310,7 +328,7 @@
           <div class="grid-2" style="margin-bottom: 1.5rem;">
             <div class="form-group">
               <label for="poolSize">Approximate Pool Volume (Gallons)</label>
-              <select id="poolSize" style="border-radius: 8px; width: 100%; padding: 0.75rem 1rem; border: 1px solid var(--border-color); background: var(--bg-color); color: var(--text-color);">
+              <select id="poolSize" style="border-radius: 8px; width: 100%; padding: 0.75rem 1rem; border: 1px solid var(--border-color); background: var(--bg-secondary); color: var(--text-color);">
                 <option value="small">Small (Under 10,000 gal)</option>
                 <option value="medium" selected>Standard (10,000 - 25,000 gal)</option>
                 <option value="large">Estate Large (25,000 - 50,000 gal)</option>
@@ -319,7 +337,7 @@
             </div>
             <div class="form-group">
               <label for="targetDate">Requested Service Date</label>
-              <input type="date" id="targetDate" class="form-control" required style="border-radius: 8px; width: 100%; padding: 0.75rem 1rem; border: 1px solid var(--border-color); background: var(--bg-color); color: var(--text-color);">
+              <input type="date" id="targetDate" class="form-control" required style="border-radius: 8px; width: 100%; padding: 0.75rem 1rem; border: 1px solid var(--border-color); background: var(--bg-secondary); color: var(--text-color);">
               <span class="error-msg">Please pick a service date.</span>
             </div>
           </div>
@@ -341,7 +359,7 @@
 
           <div style="margin-bottom: 2rem;">
             <label for="clientNotes">Additional Notes / Instructions</label>
-            <textarea id="clientNotes" rows="4" placeholder="Gate code is #1066. Beware of friendly dog. Filter is located on the north side." style="border-radius: 8px; width: 100%; border: 1px solid var(--border-color); background: var(--bg-color); color: var(--text-color); font-family: inherit; font-size: inherit; padding: 0.75rem 1rem;"></textarea>
+            <textarea id="clientNotes" rows="4" placeholder="Gate code is #1066. Beware of friendly dog. Filter is located on the north side." style="border-radius: 8px; width: 100%; border: 1px solid var(--border-color); background: var(--bg-secondary); color: var(--text-color); font-family: inherit; font-size: inherit; padding: 0.75rem 1rem;"></textarea>
           </div>
 
           <button type="submit" class="btn btn-primary" style="width: 100%; font-size: 1.1rem; padding: 1rem;">Book Selected Program <i class="fas fa-calendar-check"></i></button>
